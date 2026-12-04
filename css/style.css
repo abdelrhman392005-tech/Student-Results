@@ -1,0 +1,550 @@
+/* =========================
+   General Settings
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #e5edf7;
+    line-height: 1.6;
+}
+
+/* =========================
+   Header
+========================= */
+
+.header {
+    background: #101a2b;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #294e78;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #b9d9ff;
+}
+
+.header p {
+    font-size: 16px;
+    color: #91a9c7;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+    background: #111c2e;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #263e5e;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    overflow-x: auto;
+}
+
+.card h2 {
+    color: #8dbfff;
+    margin-bottom: 20px;
+    font-size: 23px;
+    border-bottom: 1px solid #29496d;
+    padding-bottom: 10px;
+}
+
+/* =========================
+   Form
+========================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    color: #b9d4f5;
+    margin-top: 8px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    background: #0a1424;
+    color: #ffffff;
+    border: 1px solid #29496d;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input::placeholder {
+    color: #71849d;
+}
+
+form input:focus {
+    border-color: #65aaff;
+    box-shadow: 0 0 8px rgba(75, 145, 230, 0.25);
+}
+
+/* =========================
+   Add Student Button
+========================= */
+
+form button {
+    background: #24558a;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #3676b8;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   Student Table
+========================= */
+
+table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #0b1422;
+}
+
+table th,
+table td {
+    border: 1px solid #29415f;
+    padding: 12px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+table th {
+    background: #1b3453;
+    color: #b9d9ff;
+    font-weight: bold;
+}
+
+table td {
+    color: #e1eaf5;
+    background: #101c2d;
+}
+
+table tr:nth-child(even) td {
+    background: #15243a;
+}
+
+/* =========================
+   Delete Button
+========================= */
+
+.delete-btn {
+    background: #24558a;
+    color: white;
+    border: 1px solid #5489bd;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #3676b8;
+    box-shadow: 0 0 10px rgba(75, 145, 230, 0.3);
+}
+
+/* =========================
+   Student Management
+========================= */
+
+.card p {
+    color: #9db3ce;
+    font-size: 15px;
+}
+
+/* =========================
+   General Buttons
+========================= */
+
+button {
+    cursor: pointer;
+}
+
+/* =========================
+   Scrollbar
+========================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080d18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #294e78;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #4784bd;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+
+    table th,
+    table td {
+        padding: 9px;
+        font-size: 13px;
+    }
+}
+
+.edit-btn {
+    background: #3676b8;
+    color: white;
+    border: 1px solid #65aaff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.edit-btn:hover {
+    background: #4b91d6;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    background: #0a1424;
+    color: white;
+    border: 1px solid #29496d;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #65aaff;
+    box-shadow: 0 0 8px rgba(75, 145, 230, 0.25);
+}
+
+#searchInput::placeholder {
+    color: #71849d;
+}
+
+/* Statistics Dashboard */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-box {
+    background: #0b1422;
+    border: 1px solid #294e78;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-box:hover {
+    border-color: #65aaff;
+    transform: translateY(-4px);
+}
+
+.stat-box h3 {
+    color: #91bfff;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.stat-box p {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   Final Design Improvements
+========================= */
+
+body {
+    background: linear-gradient(135deg, #070b14, #101b2e);
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, #101a2b, #172d49);
+    border-bottom: 2px solid #438bd1;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Cards */
+
+.card {
+    background: rgba(17, 28, 46, 0.95);
+    border: 1px solid #294e78;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #4c91d5;
+}
+
+/* Section Titles */
+
+.card h2 {
+    color: #9bcaff;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Table */
+
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #1b3453;
+    color: #c5e0ff;
+    padding: 15px;
+}
+
+table td {
+    padding: 13px;
+}
+
+table tr:hover td {
+    background: #203653;
+}
+
+/* Buttons */
+
+.edit-btn,
+.delete-btn {
+    margin: 3px;
+    transition: 0.3s;
+}
+
+.edit-btn:hover,
+.delete-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Form Inputs */
+
+form input {
+    transition: 0.3s ease;
+}
+
+form input:focus {
+    border-color: #65aaff;
+    box-shadow: 0 0 12px rgba(101, 170, 255, 0.2);
+}
+
+/* Statistics */
+
+.stat-box {
+    background: linear-gradient(145deg, #101e32, #0b1422);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(55, 120, 190, 0.15);
+}
+
+.stat-box p {
+    color: #8fc4ff;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-box {
+        padding: 14px;
+    }
+
+    .stat-box h3 {
+        font-size: 13px;
+    }
+
+    .stat-box p {
+        font-size: 23px;
+    }
+}
+
+/* Search Design */
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+}
+
+#clearSearch {
+    background: #24558a;
+    color: white;
+    border: 1px solid #5489bd;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#clearSearch:hover {
+    background: #3676b8;
+}
+
+@media (max-width: 500px) {
+    .search-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        padding: 25px 10px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 96%;
+    }
+
+    .card {
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+
+    form input {
+        font-size: 14px;
+        padding: 11px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .stat-box h3 {
+        font-size: 12px;
+    }
+
+    .stat-box p {
+        font-size: 22px;
+    }
+
+    .card {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 950px;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    #clearSearch {
+        width: 100%;
+    }
+
+}
